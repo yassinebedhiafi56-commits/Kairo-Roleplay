@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d12">
+  <title>KAIRO ROLEPLAY</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <div class="shade"></div>
+    <header class="top"><span class="brand-mark">K</span><span>KAIRO <b>ROLEPLAY</b></span></header>
+    <section class="hero">
+      <p class="eyebrow">SAN ANDREAS • ROLEPLAY COMMUNITY</p>
+      <h1>YOUR STORY<br><em>STARTS HERE.</em></h1>
+      <p class="sub">Enter the city. Create your character. Write your story.</p>
+      <section id="loginPanel" class="panel">
+        <h2>WELCOME TO KAIRO</h2>
+        <p>Sign in with your Discord account to continue.</p>
+        <button id="discordBtn" class="discord"> <span>●</span> Continue with Discord</button>
+      </section>
+      <section id="serverPanel" class="panel hidden">
+        <h2>CREATE YOUR CHARACTER</h2>
+        <p>Choose your in-game name.</p>
+        <label for="firstname">FIRSTNAME_LASTNAME</label>
+        <input id="firstname" maxlength="24" autocomplete="off" placeholder="Firstname_Lastname">
+        <button id="connectBtn" class="primary">CONNECT WITH SERVER</button>
+        <button id="logoutBtn" class="quiet">Log out of Discord</button>
+      </section>
+      <p id="status" class="status" role="status"></p>
+    </section>
+    <footer>UNOFFICIAL COMMUNITY LAUNCHER • KAIRO ROLEPLAY</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
